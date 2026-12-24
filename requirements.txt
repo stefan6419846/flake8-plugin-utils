@@ -10,4 +10,4 @@ pytest-cov==7.1.0
 pytest-deadfixtures==4.0.1
 pytest-mock==3.17.0
 types-flake8==7.5.0.20261122
-types-pyflakes==3.4.0.20261117
+types-pyflakes==4.0.0.20261216
